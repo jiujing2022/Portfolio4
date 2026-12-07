@@ -422,7 +422,7 @@
     font-family: 'Space Mono', monospace;
     font-size: 0.68rem;
     color: var(--muted);
-    min-width: 120px;
+    min-width: 140px;
     line-height: 1.6;
   }
   .training-name { font-weight: 700; font-size: 0.9rem; margin-bottom: 4px; }
@@ -439,13 +439,8 @@
   }
   footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
   footer a:hover { color: #fff; }
-/* ── FADE IN ANIMATION ── */
+  /* ── VISIBILITY ── */
   .fade-in {
-    opacity: 1;
-    transform: none;
-    transition: opacity 0.4s ease, transform 0.4s ease;
-  }
-  .fade-in.visible {
     opacity: 1;
     transform: none;
   }
@@ -463,6 +458,7 @@
     .timeline-dot { left: 97px; }
     .detail-card-header { flex-direction: column; gap: 8px; }
     .skills-grid { grid-template-columns: 1fr; }
+    .training-item { flex-direction: column; gap: 8px; }
   }
 </style>
 </head>
@@ -875,7 +871,7 @@
     </div>
   </div>
 </section>
-<!-- CERTIFICATIONS -->
+<!-- CERTIFICATIONS & TRAINING -->
 <section id="certs" style="background:#fff; max-width:100%; padding:80px 0;">
   <div style="max-width:1100px; margin:0 auto; padding:0 40px;">
     <div class="section-header">
@@ -911,4 +907,45 @@
       <div class="section-rule"></div>
     </div>
     <div class="training-list">
-      <div class="training-item fade-in
+      <div class="training-item fade-in">
+        <div class="training-period">2025.05<br>– 2025.09</div>
+        <div>
+          <div class="training-name">SCTポリテクニク・カレッジ山形校 Javaプログラミング科</div>
+          <div class="training-detail">Java（Servlet/JSP）、Python、MySQLを用いたWebアプリケーション開発を学習</div>
+        </div>
+      </div>
+      <div class="training-item fade-in">
+        <div class="training-period">2022.04<br>– 2022.08</div>
+        <div>
+          <div class="training-name">KENスクール</div>
+          <div class="training-detail">LPIC・CCNA 資格取得学習</div>
+        </div>
+      </div>
+      <div class="training-item fade-in">
+        <div class="training-period">2020.04<br>– 2020.08</div>
+        <div>
+          <div class="training-name">千葉県立我孫子高等技術専門校</div>
+          <div class="training-detail">基本情報技術者試験・Excel VBA/マクロ学習</div>
+        </div>
+      </div>
+      <div class="training-item fade-in">
+        <div class="training-period">2012.08<br>– 2013.03</div>
+        <div>
+          <div class="training-name">上海外国語大学</div>
+          <div class="training-detail">海外勤務（株式会社パソナ：2012.08 – 2014.07）期間中の一部として所属</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- FOOTER -->
+<footer>
+  <div style="margin-bottom:12px;">
+    <a href="https://jiujing2022.github.io/Portfolio4/" target="_blank">GitHub Portfolio</a> ·
+    <a href="https://github.com/jiujing2022/Portfolio4" target="_blank">Repository</a>
+  </div>
+  <div>酒井 晃一 — Koichi Sakai ／ IT Infrastructure, Identity &amp; PMO Consultant</div>
+  <div style="margin-top:8px; font-size:0.62rem; opacity:0.5;">Updated: December 2026</div>
+</footer>
+</body>
+</html>
