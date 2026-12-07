@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>酒井 晃一 | IT Infrastructure & Cloud Consultant</title>
+<title>酒井 晃一 | IT Infrastructure, Identity &amp; PMO Consultant</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=DM+Serif+Display:ital@0;1&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
@@ -18,11 +18,8 @@
     --tag-bg: #1a3a5c;
     --tag-text: #fff;
   }
-
   * { margin: 0; padding: 0; box-sizing: border-box; }
-
   html { scroll-behavior: smooth; }
-
   body {
     background: var(--paper);
     color: var(--ink);
@@ -31,7 +28,6 @@
     line-height: 1.8;
     overflow-x: hidden;
   }
-
   /* ── NAV ── */
   nav {
     position: fixed; top: 0; left: 0; right: 0; z-index: 100;
@@ -59,7 +55,6 @@
     transition: color 0.2s;
   }
   .nav-links a:hover { color: var(--accent); }
-
   /* ── HERO ── */
   .hero {
     min-height: 100vh;
@@ -121,7 +116,7 @@
     margin-bottom: 40px;
   }
   .hero-stats {
-    display: flex; gap: 32px;
+    display: flex; gap: 32px; flex-wrap: wrap;
   }
   .stat { text-align: center; }
   .stat-num {
@@ -136,7 +131,6 @@
     color: rgba(255,255,255,0.5);
     letter-spacing: 0.05em;
   }
-
   .hero-right {
     background: var(--paper);
     padding: 80px 60px;
@@ -156,11 +150,11 @@
     flex: 1; height: 1px; background: var(--border);
   }
   .pr-item {
-    margin-bottom: 28px;
-    padding-bottom: 28px;
+    margin-bottom: 24px;
+    padding-bottom: 24px;
     border-bottom: 1px solid var(--border);
   }
-  .pr-item:last-child { border-bottom: none; }
+  .pr-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
   .pr-num {
     font-family: 'Space Mono', monospace;
     font-size: 0.68rem;
@@ -179,7 +173,6 @@
     color: var(--muted);
     line-height: 1.85;
   }
-
   /* ── SECTION WRAPPER ── */
   section {
     padding: 80px 0;
@@ -206,7 +199,6 @@
   .section-rule {
     flex: 1; height: 1px; background: var(--border);
   }
-
   /* ── SKILLS ── */
   .skills-grid {
     display: grid;
@@ -248,7 +240,6 @@
     border-radius: 2px;
     letter-spacing: 0.05em;
   }
-
   /* ── CERTIFICATIONS ── */
   .cert-list {
     display: grid;
@@ -275,7 +266,6 @@
     color: var(--ink);
     line-height: 1.5;
   }
-
   /* ── CAREER TIMELINE ── */
   .timeline { position: relative; }
   .timeline::before {
@@ -292,7 +282,6 @@
   }
   .timeline-item + .timeline-item .timeline-meta { padding-top: 24px; }
   .timeline-item + .timeline-item .timeline-content { padding-top: 24px; border-top: 1px dashed var(--border); }
-
   .timeline-meta {
     text-align: right;
     padding-right: 24px;
@@ -314,7 +303,6 @@
     box-shadow: 0 0 0 1px var(--accent);
   }
   .timeline-item:first-child .timeline-dot { background: var(--accent2); box-shadow: 0 0 0 1px var(--accent2); }
-
   .timeline-content { padding-bottom: 0; }
   .timeline-company {
     font-weight: 700;
@@ -345,8 +333,7 @@
     border-radius: 2px;
     letter-spacing: 0.05em;
   }
-
-  /* ── DETAIL CARDS (直近3社) ── */
+  /* ── DETAIL CARDS (直近案件) ── */
   .detail-cards { display: flex; flex-direction: column; gap: 40px; }
   .detail-card {
     background: #fff;
@@ -424,7 +411,6 @@
     border-radius: 2px;
     letter-spacing: 0.05em;
   }
-
   /* ── TRAINING ── */
   .training-list { display: flex; flex-direction: column; gap: 16px; }
   .training-item {
@@ -441,7 +427,6 @@
   }
   .training-name { font-weight: 700; font-size: 0.9rem; margin-bottom: 4px; }
   .training-detail { font-size: 0.82rem; color: var(--muted); line-height: 1.7; }
-
   /* ── FOOTER ── */
   footer {
     background: var(--accent);
@@ -454,7 +439,6 @@
   }
   footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
   footer a:hover { color: #fff; }
-
   /* ── FADE IN ANIMATION ── */
   .fade-in {
     opacity: 0;
@@ -465,7 +449,6 @@
     opacity: 1;
     transform: none;
   }
-
   /* ── RESPONSIVE ── */
   @media (max-width: 768px) {
     .hero { grid-template-columns: 1fr; }
@@ -484,7 +467,6 @@
 </style>
 </head>
 <body>
-
 <!-- NAV -->
 <nav>
   <div class="nav-name">酒井 晃一</div>
@@ -496,7 +478,6 @@
     <li><a href="#certs">Certs</a></li>
   </ul>
 </nav>
-
 <!-- HERO -->
 <div class="hero" id="about">
   <div class="hero-left">
@@ -504,18 +485,18 @@
     <div class="hero-name">酒井 晃一</div>
     <div class="hero-name-en">Koichi Sakai</div>
     <div class="hero-title">
-      IT Infrastructure &amp; Cloud Consultant<br>
-      M365 / Azure AD / Identity Management<br>
-      Technical Consulting · Project Leadership
+      IT Infrastructure, Identity &amp; PMO Consultant<br>
+      Microsoft 365 / Entra ID / Active Directory<br>
+      Technical Consulting · Project Leadership · Remote Ready
     </div>
     <div class="hero-stats">
       <div class="stat">
-        <span class="stat-num">13+</span>
-        <span class="stat-label">Years Exp.</span>
+        <span class="stat-num">~20</span>
+        <span class="stat-label">Years in IT</span>
       </div>
       <div class="stat">
-        <span class="stat-num">1,000</span>
-        <span class="stat-label">Scale Migration</span>
+        <span class="stat-num">15,524</span>
+        <span class="stat-label">AD Users Assessed</span>
       </div>
       <div class="stat">
         <span class="stat-num">80%</span>
@@ -523,36 +504,30 @@
       </div>
     </div>
   </div>
-
   <div class="hero-right">
     <div class="hero-section-label">Self PR</div>
-
     <div class="pr-item">
       <div class="pr-num">01</div>
-      <div class="pr-title">IT基盤設計・クラウド移行の上流から実装までの一気通貫経験</div>
-      <div class="pr-body">M365・Azure AD・Adobe Admin Consoleを軸に、設計・構築・移行・運用保守までを一気通貫で担当。1,000名規模テナント移行プロジェクトでは要件定義からハイパーケアまでリーダーとして主導し、問い合わせ数を想定比80%削減。</div>
+      <div class="pr-title">IT基盤・ID管理・クラウド移行の上流から文書化・PMOまで対応</div>
+      <div class="pr-body">Microsoft 365、Entra ID（Azure AD）、Active Directory、Adobe Admin Consoleを軸に、現状調査・課題分析・移行方針策定・運用設計・PMOまで担当。大規模AD移行案件（4ドメイン・15,524ユーザー・GPO 1,162件・AD FS 75RP）や1,000名規模のM365移行案件で要件整理と合意形成を推進。</div>
     </div>
-
     <div class="pr-item">
       <div class="pr-num">02</div>
-      <div class="pr-title">技術的背景のない相手への専門知識の言語化・提案力</div>
-      <div class="pr-body">エンタープライズ顧客のIT管理者に対し、Azure AD・Okta・GWSの認証基盤概念を平易な言葉で説明しながら、SSO構築・Identity管理を実装まで伴走。「正確さ」と「相手が動ける形」を両立する説明能力を持つ。</div>
+      <div class="pr-title">専門知識の分かりやすい言語化とステークホルダー調整力</div>
+      <div class="pr-body">エンタープライズ顧客のIT管理者や関連部門に対し、Entra ID・Okta・Google Workspace・SSOなどの認証基盤や移行方針を平易な言葉で整理・説明。海外チームやベンダー、顧客部門との技術要件すり合わせや合意形成にも対応。</div>
     </div>
-
     <div class="pr-item">
       <div class="pr-num">03</div>
-      <div class="pr-title">顧客課題の要件定義・技術的解決策の提言・合意形成力</div>
-      <div class="pr-body">技術的制約と顧客要望が対立する場面で代替案を提示し合意形成を主導。パッケージを当てはめるのではなく、ヒアリングから最適解をゼロから提言するスタイル。</div>
+      <div class="pr-title">運用標準化・自動化による業務負荷削減</div>
+      <div class="pr-body">移行後の運用フロー標準化による問い合わせ数削減（想定比80%減）や、PowerShellによるアカウント管理・ログ取得の自動化・スクリプト作成、マニュアル・チェックリスト整備など、現場が無理なく回せる仕組みづくりに注力。</div>
     </div>
-
     <div class="pr-item">
       <div class="pr-num">04</div>
-      <div class="pr-title">先端技術への継続的な学習姿勢とAI・クラウド活用への積極性</div>
-      <div class="pr-body">生成AIプロンプトエンジニア検定・Google AI Essentials取得（2024）。AWS・Terraformをキャッチアップ中。技術革新を楽しみ、クラウド・AI・Identity管理の知見を多様な業界課題に応用していく。</div>
+      <div class="pr-title">基本リモート＋柔軟な対面・初期集中出社に対応</div>
+      <div class="pr-body">基本リモートでの参画を軸としつつ、業務開始初期（1週間程度）の集中出社や、定常での週1日程度の首都圏出張・対面打ち合わせ（交通費・宿泊費支給前提）にも対応可能。生成AIパスポート取得など継続的な学習も実施。</div>
     </div>
   </div>
 </div>
-
 <!-- SKILLS -->
 <section id="skills">
   <div class="section-header">
@@ -560,45 +535,39 @@
     <h2 class="section-title">Technical Skills</h2>
     <div class="section-rule"></div>
   </div>
-
   <div class="skills-grid">
     <div class="skill-card fade-in">
+      <div class="skill-category">Cloud / Identity / Directory</div>
+      <div class="skill-items">Microsoft 365（Exchange Online / Teams / SharePoint / Intune / Copilot）· Microsoft Entra ID（Azure AD）· Active Directory（4ドメイン調査経験）・AD FS · MIM · GPO · Okta · Google Workspace · SSO / SAML · Adobe Admin Console</div>
+      <span class="skill-level">実務・コンサル・移行支援経験あり</span>
+    </div>
+    <div class="skill-card fade-in">
+      <div class="skill-category">Upstream / PMO / Documentation</div>
+      <div class="skill-items">要件整理・要件定義 · 現状調査・課題分析 · 移行方針・ロードマップ策定 · 運用設計 · ガイドライン・チェックリスト作成 · 進捗・課題管理（PMO）· 海外チームとの技術要件すり合わせ · 顧客折衝・合意形成</div>
+      <span class="skill-level">上流工程・PMO・文書化</span>
+    </div>
+    <div class="skill-card fade-in">
+      <div class="skill-category">Automation / Scripting / Dev</div>
+      <div class="skill-items">PowerShell（アカウント管理・ログ取得自動化・スクリプト作成・自動化検討）· Python · Java（Servlet/JSP）· MySQL · Excel VBA/マクロ</div>
+      <span class="skill-level">PowerShell実務 ／ Python・Java学習経験</span>
+    </div>
+    <div class="skill-card fade-in">
       <div class="skill-category">OS / Server</div>
-      <div class="skill-items">Windows Server · Windows 10/11 · Active Directory（ユーザー管理・GPO）· Linux（LPIC学習中）</div>
-      <span class="skill-level">実務: B ／ Linux: E</span>
+      <div class="skill-items">Windows Server · Windows 10/11 · Active Directory（ユーザー管理・GPO）· Linux（LPIC学習経験）</div>
+      <span class="skill-level">Windows・AD実務経験</span>
     </div>
     <div class="skill-card fade-in">
-      <div class="skill-category">SaaS / IDaaS</div>
-      <div class="skill-items">Microsoft 365（Exchange/Teams/SharePoint）· Azure AD（Entra ID）· Microsoft Intune（MDM/MAM）· Adobe Admin Console（SSO構築）· Google Workspace</div>
-      <span class="skill-level">M365: A ／ Adobe: B ／ GWS: D</span>
+      <div class="skill-category">Network / Support</div>
+      <div class="skill-items">TCP/IP · DNS · DHCP · NAT · VPN · RDP · ネットワーク機器/IP電話サポート · 障害切り分け・マニュアル/FAQ作成 · オペレーター育成（5名）</div>
+      <span class="skill-level">サポート・育成・品質改善</span>
     </div>
     <div class="skill-card fade-in">
-      <div class="skill-category">Network</div>
-      <div class="skill-items">TCP/IP · 小規模NW設計 · Cisco L2/L3 · OSPF · CCNA学習範囲</div>
-      <span class="skill-level">実務: C ／ 学習: D</span>
+      <div class="skill-category">Work Style</div>
+      <div class="skill-items">基本リモートワーク · 初期（1週間程度）の集中出社対応可 · 週1日程度の首都圏出張・対面打ち合わせ対応可（交通費・宿泊費支給前提）</div>
+      <span class="skill-level">リモート中心＋柔軟対応</span>
     </div>
-    <div class="skill-card fade-in">
-      <div class="skill-category">Scripting</div>
-      <div class="skill-items">PowerShell（運用自動化・ツール作成）· Python（Webアプリ・DB連携）· Java（Servlet/JSP）</div>
-      <span class="skill-level">PowerShell: B ／ Python: D</span>
-    </div>
-    <div class="skill-card fade-in">
-      <div class="skill-category">Cloud / IaC</div>
-      <div class="skill-items">Azure（Azure AD実務）· AWS（自己学習継続中）· Terraform（学習中）</div>
-      <span class="skill-level">Azure: B ／ AWS: E</span>
-    </div>
-    <div class="skill-card fade-in">
-      <div class="skill-category">上流・Project Management</div>
-      <div class="skill-items">要件定義 · 移行計画策定 · ステークホルダー調整 · メンバー育成・業務フロー整備</div>
-      <span class="skill-level">実務: B</span>
-    </div>
-  </div>
-
-  <div style="margin-top:20px; font-size:0.75rem; color:var(--muted); font-family:'Space Mono',monospace;">
-    ※ レベル: A=業務課題発見・解決+後進教育 ／ B=独力遂行 ／ C=上位者指導のもと遂行 ／ D=実務学習経験 ／ E=学習経験あり
   </div>
 </section>
-
 <!-- CAREER -->
 <section id="career" style="background:#fff; max-width:100%; padding: 80px 0;">
   <div style="max-width:1100px; margin:0 auto; padding:0 40px;">
@@ -607,75 +576,80 @@
       <h2 class="section-title">Career History</h2>
       <div class="section-rule"></div>
     </div>
-    <p style="font-size:0.8rem; color:var(--muted); margin-bottom:40px;">計13社（海外勤務2社含む）｜直近から逆順</p>
-
+    <p style="font-size:0.8rem; color:var(--muted); margin-bottom:40px;">IT業界約20年の経験｜直近から逆順</p>
     <div class="timeline">
-
+      <div class="timeline-item fade-in">
+        <div class="timeline-meta">
+          <div class="timeline-period">2026.08<br>–2026.10</div>
+        </div>
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-company">株式会社みらいワークス経由（個人事業主・業務委託）</div>
+          <div class="timeline-role">DOCUMENTATION / PMO（旧AD→新AD移行・AD依存削減）</div>
+          <div class="timeline-desc">4ドメインAD（15,524ユーザー・GPO 1,162件・AD FS 75RP等）の現状調査・課題分析・移行方針/ロードマップ策定・運用設計・PMO</div>
+          <span class="timeline-achievement">ガイドライン・調査中間報告・PMO推進</span>
+        </div>
+      </div>
       <div class="timeline-item fade-in">
         <div class="timeline-meta">
           <div class="timeline-period">2026.02<br>–2026.05</div>
         </div>
-        <div class="timeline-dot"></div>
+        <div class="timeline-dot" style="background:var(--accent);box-shadow:0 0 0 1px var(--accent);"></div>
         <div class="timeline-content">
-          <div class="timeline-company">アドビ株式会社（派遣）</div>
+          <div class="timeline-company">アドビ株式会社（派遣／派遣元：マイケル・ペイジ）</div>
           <div class="timeline-role">TECHNICAL CONSULTANT</div>
-          <div class="timeline-desc">エンタープライズ向け技術支援・導入コンサルティング</div>
-          <span class="timeline-achievement">チーム技術力の底上げに寄与</span>
+          <div class="timeline-desc">大企業向けID管理基盤・SSOの技術導入コンサルティング（Entra ID / Okta / GWS / M365連携）</div>
+          <span class="timeline-achievement">要件整理からSSO・ライセンス導入支援まで担当</span>
         </div>
       </div>
-
       <div class="timeline-item fade-in">
         <div class="timeline-meta">
           <div class="timeline-period">2025.10<br>–2025.12</div>
         </div>
         <div class="timeline-dot" style="background:var(--accent);box-shadow:0 0 0 1px var(--accent);"></div>
         <div class="timeline-content">
-          <div class="timeline-company">日本ビジネスシステムズ株式会社</div>
-          <div class="timeline-role">MIGRATION LEADER（1,000名規模）</div>
-          <div class="timeline-desc">Microsoft 365 テナント移行・環境構築</div>
-          <span class="timeline-achievement">問い合わせ数 想定比80%削減</span>
+          <div class="timeline-company">日本ビジネスシステムズ株式会社（契約社員）</div>
+          <div class="timeline-role">MIGRATION / COORDINATION（1,000名規模）</div>
+          <div class="timeline-desc">Microsoft 365環境の分離・移行プロジェクト（要件定義・移行計画検証・手順書作成・移行・フォロー）</div>
+          <span class="timeline-achievement">問い合わせ数 想定の20%以下（80%減）</span>
         </div>
       </div>
-
       <div class="timeline-item fade-in">
         <div class="timeline-meta">
           <div class="timeline-period">2023.12<br>–2025.03</div>
         </div>
         <div class="timeline-dot" style="background:var(--accent);box-shadow:0 0 0 1px var(--accent);"></div>
         <div class="timeline-content">
-          <div class="timeline-company">アルティウスリンク株式会社</div>
+          <div class="timeline-company">アルティウスリンク株式会社（契約社員）</div>
           <div class="timeline-role">SENIOR SUPPORT / TRAINER</div>
-          <div class="timeline-desc">Microsoft 365 BtoB テクニカルサポート・育成</div>
-          <span class="timeline-achievement">顧客満足度9.2 ／ OP5名育成</span>
+          <div class="timeline-desc">Microsoft 365全般（Intune・Entra ID・Exchange Online・SharePoint・Teams）BtoB技術サポート・育成</div>
+          <span class="timeline-achievement">顧客満足度9.2 ／ OP5名育成・PowerShell自動化</span>
         </div>
       </div>
-
       <div class="timeline-item fade-in">
         <div class="timeline-meta">
           <div class="timeline-period">2022.09<br>–2023.11</div>
         </div>
         <div class="timeline-dot" style="background:var(--muted);box-shadow:0 0 0 1px var(--muted);"></div>
         <div class="timeline-content">
-          <div class="timeline-company">トランスコスモス株式会社</div>
+          <div class="timeline-company">トランスコスモス株式会社（契約社員）</div>
           <div class="timeline-role">INTERNAL HELPDESK</div>
-          <div class="timeline-desc">大手製薬会社向け社内ヘルプデスク</div>
-          <span class="timeline-achievement">解決率70% ／ 対応時間15分短縮</span>
+          <div class="timeline-desc">大手製薬会社向け社内ヘルプデスク（Windows・AD・M365・VPN・RDP）</div>
+          <span class="timeline-achievement">一次解決率70% ／ 対応時間15分短縮</span>
         </div>
       </div>
-
       <div class="timeline-item fade-in">
         <div class="timeline-meta">
-          <div class="timeline-period">2020.07<br>–2022.03</div>
+          <div class="timeline-period">2020.09<br>–2022.03</div>
         </div>
         <div class="timeline-dot" style="background:var(--muted);box-shadow:0 0 0 1px var(--muted);"></div>
         <div class="timeline-content">
-          <div class="timeline-company">イオン銀行株式会社（派遣）</div>
+          <div class="timeline-company">イオン銀行株式会社（派遣／派遣元：リクルートスタッフィング）</div>
           <div class="timeline-role">CUSTOMER SUPPORT</div>
-          <div class="timeline-desc">インターネットバンキング カスタマーサポート</div>
-          <span class="timeline-achievement">注意喚起スクリプト作成・応対品質向上</span>
+          <div class="timeline-desc">インターネットバンキング カスタマーサポート（電話・チャット）</div>
+          <span class="timeline-achievement">応対用台本作成による品質統一</span>
         </div>
       </div>
-
       <div class="timeline-item fade-in">
         <div class="timeline-meta">
           <div class="timeline-period">2019.07<br>–2020.03</div>
@@ -684,127 +658,175 @@
         <div class="timeline-content">
           <div class="timeline-company">Freebit株式会社</div>
           <div class="timeline-role">TECHNICAL SUPPORT</div>
-          <div class="timeline-desc">IP電話・NW機器 テクニカルサポート</div>
-          <span class="timeline-achievement">マニュアル改訂で対応ミス30%削減</span>
+          <div class="timeline-desc">IP電話・ネットワーク機器の技術サポート（TCP/IP・DNS・DHCP・NAT）</div>
+          <span class="timeline-achievement">障害対応マニュアル作成で対応ミス30%削減</span>
         </div>
       </div>
-
       <div class="timeline-item fade-in">
         <div class="timeline-meta">
           <div class="timeline-period">2019.01<br>–2019.06</div>
         </div>
         <div class="timeline-dot" style="background:var(--muted);box-shadow:0 0 0 1px var(--muted);"></div>
         <div class="timeline-content">
-          <div class="timeline-company">りそな銀行株式会社（派遣）</div>
+          <div class="timeline-company">りそな銀行株式会社（派遣／派遣元：ランスタッド）</div>
           <div class="timeline-role">BANKING SUPPORT</div>
-          <div class="timeline-desc">法人向けインターネットバンキングサポート</div>
+          <div class="timeline-desc">法人向けインターネットバンキング カスタマーサポート</div>
           <span class="timeline-achievement">応対品質評価 Aランク継続取得</span>
         </div>
       </div>
-
       <div class="timeline-item fade-in">
         <div class="timeline-meta">
           <div class="timeline-period">2017.02<br>–2018.09</div>
         </div>
         <div class="timeline-dot" style="background:var(--muted);box-shadow:0 0 0 1px var(--muted);"></div>
         <div class="timeline-content">
-          <div class="timeline-company">トランスコスモス株式会社</div>
+          <div class="timeline-company">トランスコスモス株式会社（契約社員）</div>
           <div class="timeline-role">TECHNICAL SUPPORT</div>
-          <div class="timeline-desc">大手PCメーカー テクニカルサポート</div>
+          <div class="timeline-desc">大手PCメーカー向け技術サポート（Windows OS 7/8/10・ハードウェア切り分け）</div>
           <span class="timeline-achievement">品質改善提案書 作成・展開</span>
         </div>
       </div>
-
       <div class="timeline-item fade-in">
         <div class="timeline-meta">
           <div class="timeline-period">2014.11<br>–2017.01</div>
         </div>
         <div class="timeline-dot" style="background:var(--muted);box-shadow:0 0 0 1px var(--muted);"></div>
         <div class="timeline-content">
-          <div class="timeline-company">日本コンセントリクス株式会社</div>
+          <div class="timeline-company">日本コンセントリクス株式会社（契約社員）</div>
           <div class="timeline-role">BPO SUPPORT</div>
           <div class="timeline-desc">クレジット会社 ECサイトサポート</div>
-          <span class="timeline-achievement">FAQ整備による情報共有効率化</span>
+          <span class="timeline-achievement">FAQ作成による情報共有効率化</span>
         </div>
       </div>
-
       <div class="timeline-item fade-in">
         <div class="timeline-meta">
           <div class="timeline-period">2012.08<br>–2014.07</div>
         </div>
         <div class="timeline-dot" style="background:var(--muted);box-shadow:0 0 0 1px var(--muted);"></div>
         <div class="timeline-content">
-          <div class="timeline-company">株式会社パソナ</div>
+          <div class="timeline-company">株式会社パソナ（契約社員・海外勤務）</div>
           <div class="timeline-role">CORPORATE SALES</div>
           <div class="timeline-desc">法人営業・人材リサーチ</div>
           <span class="timeline-achievement">紹介成約率 前年比+20%改善</span>
         </div>
       </div>
-
+      <div class="timeline-item fade-in">
+        <div class="timeline-meta">
+          <div class="timeline-period">2011.11<br>–2012.01</div>
+        </div>
+        <div class="timeline-dot" style="background:var(--muted);box-shadow:0 0 0 1px var(--muted);"></div>
+        <div class="timeline-content">
+          <div class="timeline-company">株式会社NTTぷらら（派遣／派遣元：パーソルテンプスタッフ）</div>
+          <div class="timeline-role">CUSTOMER SUPPORT</div>
+          <div class="timeline-desc">ISP事業 カスタマーサポート</div>
+          <span class="timeline-achievement">繁忙期の混雑緩和に貢献</span>
+        </div>
+      </div>
       <div class="timeline-item fade-in">
         <div class="timeline-meta">
           <div class="timeline-period">2010.01<br>–2011.09</div>
         </div>
         <div class="timeline-dot" style="background:var(--muted);box-shadow:0 0 0 1px var(--muted);"></div>
         <div class="timeline-content">
-          <div class="timeline-company">トランスコスモスタイランド株式会社</div>
+          <div class="timeline-company">トランスコスモスタイランド株式会社（契約社員・海外勤務）</div>
           <div class="timeline-role">CUSTOMER SUPPORT（Thailand）</div>
-          <div class="timeline-desc">ECサイト受注・返品 カスタマーサポート</div>
-          <span class="timeline-achievement">1時間平均12件・チームトップ達成</span>
+          <div class="timeline-desc">ECサイト受注・返品対応</div>
+          <span class="timeline-achievement">1時間平均12件対応・チームトップ実績</span>
         </div>
       </div>
-
       <div class="timeline-item fade-in">
         <div class="timeline-meta">
           <div class="timeline-period">2006.09<br>–2009.10</div>
         </div>
         <div class="timeline-dot" style="background:var(--muted);box-shadow:0 0 0 1px var(--muted);"></div>
         <div class="timeline-content">
-          <div class="timeline-company">NTTデータ3C株式会社</div>
-          <div class="timeline-role">CONTACT CENTER AGENT</div>
-          <div class="timeline-desc">電話・ISPサポート・オプション提案営業</div>
-          <span class="timeline-achievement">社内売上1位 最優秀販売賞受賞</span>
+          <div class="timeline-company">NTTデータ3C株式会社（契約社員）</div>
+          <div class="timeline-role">CONTACT CENTER / SALES</div>
+          <div class="timeline-desc">電話・ISPサポート、オプション提案営業</div>
+          <span class="timeline-achievement">社内売上1位・最優秀販売賞受賞</span>
         </div>
       </div>
-
+      <div class="timeline-item fade-in">
+        <div class="timeline-meta">
+          <div class="timeline-period">2004.04<br>–2006.08</div>
+        </div>
+        <div class="timeline-dot" style="background:var(--muted);box-shadow:0 0 0 1px var(--muted);"></div>
+        <div class="timeline-content">
+          <div class="timeline-company">サンワード貿易株式会社（正社員）</div>
+          <div class="timeline-role">CORPORATE STAFF</div>
+          <div class="timeline-desc">正社員として業務に従事</div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
-
-<!-- DETAIL (直近3社) -->
+<!-- DETAIL (直近案件) -->
 <section id="detail">
   <div class="section-header">
     <span class="section-num">04</span>
     <h2 class="section-title">Project Detail</h2>
     <div class="section-rule"></div>
   </div>
-  <p style="font-size:0.8rem;color:var(--muted);margin-bottom:40px;">直近3社の詳細</p>
-
+  <p style="font-size:0.8rem;color:var(--muted);margin-bottom:40px;">直近の主要プロジェクト詳細</p>
   <div class="detail-cards">
-
-    <!-- Adobe -->
+    <!-- Mirai Works (AD Migration & PMO) -->
     <div class="detail-card fade-in">
       <div class="detail-card-header">
         <div>
-          <div class="detail-card-no">NO.13 — LATEST</div>
-          <div class="detail-card-company">アドビ株式会社</div>
-          <div style="font-size:0.75rem;color:rgba(255,255,255,0.6);margin-top:4px;">派遣元: マイケル・ペイジ・インターナショナル・ジャパン</div>
+          <div class="detail-card-no">LATEST — AD MIGRATION &amp; PMO</div>
+          <div class="detail-card-company">株式会社みらいワークス経由（個人事業主・業務委託）</div>
+          <div style="font-size:0.75rem;color:rgba(255,255,255,0.6);margin-top:4px;">旧ADから新ADへの移行プロジェクト（AD依存削減）</div>
         </div>
-        <div class="detail-card-period">2026.02 – 2026.05<br>派遣社員 / テクニカルコンサルタント</div>
+        <div class="detail-card-period">2026.08 – 2026.10<br>業務委託 / 文書作成・PMO</div>
       </div>
       <div class="detail-card-body">
         <div class="detail-section-title">Responsibilities</div>
         <ul class="detail-list">
-          <li>ETLA/VIPMP契約企業のIT管理者に対し、オンボーディングからライセンス展開までの技術支援を実施</li>
-          <li>ライセンスデプロイメント・アクティベーション・Identity管理（SSO構築）・ユーザー移行の実装コンサルティング</li>
-          <li>アカウント営業・インサイドセールス・代理店と連携し、要件定義から実装支援までを伴走</li>
-          <li>Admin Console周辺の動作検証・関連部門からの技術検証依頼への対応</li>
+          <li>調査対象環境（4ドメインのAD、ユーザー15,524件、GPO 1,162件、AD FSの連携先75件等）の現状調査・課題分析・移行方針・ロードマップ策定・運用設計の文書化</li>
+          <li>海外チームとの技術要件のすり合わせ、進捗・課題の管理、PM補佐などのPMO業務</li>
+          <li>システム担当者向けの中間報告資料（4ドメイン構成・信頼関係・OU/グループ用途・15,524ユーザー照合・AD FS 75RPとEntra SAML候補71件対応・MIM Management Agent未確認事項・GPO 1,162件/サービスID 839件/64ID・199SPN集計・周辺基盤・リスク・P0/P1対応・完了条件等）を作成</li>
+        </ul>
+        <div class="achievement-box">
+          <div class="detail-section-title" style="margin-top:0;">Achievements &amp; Deliverables</div>
+          <ul class="detail-list">
+            <li>アプリケーション導入・改修担当者向けに、認証・アカウント実装ガイドライン確認資料、初期確認7問、3種類の判断フロー図、A～D対応区分案・様式A～D、用語集・技術詳細・グローバル標準対応表・レビュー反映状況表を作成</li>
+            <li>大企業の情シス・社内SE・PMO担当者や外部ベンダー、海外チームの間に入り、移行判断に必要な課題・リスク・今後の対応を整理・可視化</li>
+          </ul>
+        </div>
+        <div class="detail-section-title">Tech Stack</div>
+        <div class="tech-tags">
+          <span class="tech-tag">Active Directory（4 Domains）</span>
+          <span class="tech-tag">Microsoft Entra ID</span>
+          <span class="tech-tag">AD FS</span>
+          <span class="tech-tag">MIM</span>
+          <span class="tech-tag">GPO</span>
+          <span class="tech-tag">Microsoft 365 / Copilot</span>
+        </div>
+      </div>
+    </div>
+    <!-- Adobe -->
+    <div class="detail-card fade-in">
+      <div class="detail-card-header">
+        <div>
+          <div class="detail-card-no">IDENTITY &amp; SSO CONSULTING</div>
+          <div class="detail-card-company">アドビ株式会社</div>
+          <div style="font-size:0.75rem;color:rgba(255,255,255,0.6);margin-top:4px;">派遣元: マイケル・ペイジ・インターナショナル・ジャパン株式会社</div>
+        </div>
+        <div class="detail-card-period">2026.02 – 2026.05<br>派遣社員 / 技術導入コンサルタント</div>
+      </div>
+      <div class="detail-card-body">
+        <div class="detail-section-title">Responsibilities</div>
+        <ul class="detail-list">
+          <li>大企業のIT部門に対し、Okta・Google Workspace・Entra ID等からの絞り込み・要件整理およびMicrosoft 365連携を考慮したID管理基盤の設計・導入支援</li>
+          <li>セキュリティ要件に応じたライセンス選定（Entra ID P1/P2等）、移行手順作成、提案資料を用いた説明・合意形成</li>
+          <li>ライセンスの展開・有効化、SSO構築、ユーザー移行の導入支援</li>
+          <li>営業担当・代理店と連携した要件整理から導入支援までの一貫対応、Admin Console周辺の動作検証・技術検証対応</li>
         </ul>
         <div class="achievement-box">
           <div class="detail-section-title" style="margin-top:0;">Achievements</div>
           <ul class="detail-list">
-            <li>エンタープライズ顧客のSSO構築・Identity管理において、要件定義から動作検証・実装まで技術的責任を持って完遂</li>
-            <li>IT知識を持たない顧客担当者にも分かりやすい技術説明を徹底し、スムーズなオンボーディングを実現</li>
+            <li>大企業顧客のSSO構築・ID管理で、要件整理から動作確認・導入まで技術面の責任者として担当</li>
+            <li>ITに詳しくない担当者にも分かりやすく説明し、導入をスムーズに進めて顧客満足度向上に貢献</li>
           </ul>
         </div>
         <div class="detail-section-title">Tech Stack</div>
@@ -812,38 +834,37 @@
           <span class="tech-tag">Adobe Admin Console</span>
           <span class="tech-tag">ETLA / VIPMP</span>
           <span class="tech-tag">SSO / SAML</span>
+          <span class="tech-tag">Entra ID / Okta / GWS</span>
           <span class="tech-tag">Microsoft 365</span>
         </div>
       </div>
     </div>
-
     <!-- JBS -->
     <div class="detail-card fade-in">
       <div class="detail-card-header">
         <div>
-          <div class="detail-card-no">NO.12</div>
+          <div class="detail-card-no">M365 MIGRATION (1,000 USERS)</div>
           <div class="detail-card-company">日本ビジネスシステムズ株式会社</div>
         </div>
-        <div class="detail-card-period">2025.10 – 2025.12<br>契約社員 / 移行リーダー（1,000名規模）</div>
+        <div class="detail-card-period">2025.10 – 2025.12<br>契約社員 / 移行業務・調整役（1,000名規模）</div>
       </div>
       <div class="detail-card-body">
         <div class="detail-section-title">Responsibilities</div>
         <ul class="detail-list">
-          <li>SaaS環境（Microsoft 365）の分離・移行プロジェクトにて顧客IT部門・エンドユーザーとの調整役を担当</li>
-          <li>担当フェーズ：要件定義・移行計画検証・手順書策定・移行実施・移行後ハイパーケア</li>
-          <li>顧客折衝・要件定義：技術的制約と顧客要望の調整・合意形成を主導</li>
-          <li>Azure AD（Entra ID）を用いたID管理・アクセス権限の統制</li>
-          <li>PowerShellを用いた管理業務の自動化検討（工数削減施策の立案）</li>
+          <li>Microsoft 365環境の分離・移行プロジェクトにて顧客IT部門・利用者との調整役を担当</li>
+          <li>要件定義、移行計画の検証、手順書の作成、移行の実施、移行後のフォロー</li>
+          <li>Azure AD（Entra ID）を用いたID管理・アクセス権限管理、PowerShellによる管理作業の自動化検討</li>
         </ul>
         <div class="achievement-box">
           <div class="detail-section-title" style="margin-top:0;">Achievements</div>
           <ul class="detail-list">
-            <li>移行後の運用フローをゼロから標準化し、<strong>問い合わせ数を想定比80%削減</strong>（想定の20%以下に抑制）</li>
-            <li>技術的制約と顧客要望が対立する場面で代替案を提示し合意形成を主導。フルリモート環境下でのプロジェクト推進・ステークホルダー調整を完遂</li>
+            <li>移行後の運用フローを一から作成・統一し、<strong>問い合わせ数を想定の20%以下（想定比80%減）</strong>に抑制</li>
+            <li>技術上の制約と顧客要望がぶつかる場面で代替案を提示し合意形成。リモート環境で進行・調整を推進</li>
           </ul>
         </div>
         <div class="detail-section-title">Tech Stack</div>
         <div class="tech-tags">
+          <span class="tech-tag">Windows OS</span>
           <span class="tech-tag">Microsoft 365</span>
           <span class="tech-tag">Azure AD / Entra ID</span>
           <span class="tech-tag">PowerShell</span>
@@ -852,46 +873,8 @@
         </div>
       </div>
     </div>
-
-    <!-- Altius -->
-    <div class="detail-card fade-in">
-      <div class="detail-card-header">
-        <div>
-          <div class="detail-card-no">NO.11</div>
-          <div class="detail-card-company">アルティウスリンク株式会社</div>
-        </div>
-        <div class="detail-card-period">2023.12 – 2025.03<br>契約社員 / 上位者・育成担当</div>
-      </div>
-      <div class="detail-card-body">
-        <div class="detail-section-title">Responsibilities</div>
-        <ul class="detail-list">
-          <li>Microsoft 365全般（Intune・Azure AD・Exchange Online・SharePoint・Teams）のBtoB技術サポート</li>
-          <li>Intuneを用いた端末管理・ポリシー適用・リモートワイプ等の運用支援</li>
-          <li>Azure ADによるアカウント・グループ管理・アクセス制御の問い合わせ対応</li>
-          <li>PowerShellを活用したアカウント管理・ログ取得の自動化・スクリプト作成</li>
-          <li>オペレーター5名への業務レクチャー・育成担当</li>
-        </ul>
-        <div class="achievement-box">
-          <div class="detail-section-title" style="margin-top:0;">Achievements</div>
-          <ul class="detail-list">
-            <li>平均解決時間10%短縮・<strong>顧客満足度スコア9.2（10点満点）</strong>を達成。オペレーター5名の育成・技術力底上げに貢献</li>
-            <li>PowerShellを活用した自動化施策の立案・実装により運用工数を削減。ナレッジ集約・マニュアル整備でチーム全体の回答品質を向上</li>
-          </ul>
-        </div>
-        <div class="detail-section-title">Tech Stack</div>
-        <div class="tech-tags">
-          <span class="tech-tag">Microsoft 365</span>
-          <span class="tech-tag">Azure AD / Entra ID</span>
-          <span class="tech-tag">Microsoft Intune</span>
-          <span class="tech-tag">PowerShell</span>
-          <span class="tech-tag">Exchange Online</span>
-        </div>
-      </div>
-    </div>
-
   </div>
 </section>
-
 <!-- CERTIFICATIONS -->
 <section id="certs" style="background:#fff; max-width:100%; padding:80px 0;">
   <div style="max-width:1100px; margin:0 auto; padding:0 40px;">
@@ -902,8 +885,16 @@
     </div>
     <div class="cert-list">
       <div class="cert-item fade-in">
+        <div class="cert-year">1999.11</div>
+        <div class="cert-name">普通自動車免許（第一種）</div>
+      </div>
+      <div class="cert-item fade-in">
+        <div class="cert-year">2003.11</div>
+        <div class="cert-name">初級システムアドミニストレータ</div>
+      </div>
+      <div class="cert-item fade-in">
         <div class="cert-year">2010.05</div>
-        <div class="cert-name">Microsoft Office Master<br><span style="font-size:0.75rem;color:var(--muted);font-weight:300;">Access含む</span></div>
+        <div class="cert-name">マイクロソフトオフィスマスター（ACCESS）</div>
       </div>
       <div class="cert-item fade-in">
         <div class="cert-year">2013.07</div>
@@ -911,78 +902,13 @@
       </div>
       <div class="cert-item fade-in">
         <div class="cert-year">2024.10</div>
-        <div class="cert-name">生成AIプロンプトエンジニア検定</div>
-      </div>
-      <div class="cert-item fade-in">
-        <div class="cert-year">2024.10</div>
-        <div class="cert-name">Google AI Essentials</div>
+        <div class="cert-name">生成AIパスポート</div>
       </div>
     </div>
-
     <div class="section-header" style="margin-top:60px;">
       <span class="section-num">06</span>
-      <h2 class="section-title">Training & Education</h2>
+      <h2 class="section-title">Training &amp; Education</h2>
       <div class="section-rule"></div>
     </div>
     <div class="training-list">
-      <div class="training-item fade-in">
-        <div class="training-period">2025.05<br>– 2025.10</div>
-        <div>
-          <div class="training-name">SCTポリテクニク・カレッジ山形校</div>
-          <div class="training-detail">Javaプログラミング科（Webアプリ開発コース）：Java（Servlet/JSP）、Python、MySQL</div>
-        </div>
-      </div>
-      <div class="training-item fade-in">
-        <div class="training-period">2022.04<br>– 2022.08</div>
-        <div>
-          <div class="training-name">KENスクール</div>
-          <div class="training-detail">LPIC・CCNA 資格取得学習</div>
-        </div>
-      </div>
-      <div class="training-item fade-in">
-        <div class="training-period">2020.04<br>– 2020.08</div>
-        <div>
-          <div class="training-name">千葉県立我孫子高等技術専門校</div>
-          <div class="training-detail">基本情報技術者試験・Excel VBA/マクロ学習</div>
-        </div>
-      </div>
-      <div class="training-item fade-in">
-        <div class="training-period">卒業</div>
-        <div>
-          <div class="training-name">創価大学 経済学部経済学科</div>
-          <div class="training-detail"></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer>
-  <div style="margin-bottom:12px;">
-    <a href="https://jiujing2022.github.io/Portfolio3/" target="_blank">GitHub Portfolio</a>
-  </div>
-  <div>酒井 晃一 — Koichi Sakai ／ IT Infrastructure &amp; Cloud Consultant</div>
-  <div style="margin-top:8px; font-size:0.62rem; opacity:0.5;">Updated: May 2026</div>
-</footer>
-
-<script>
-  // Intersection Observer for fade-in
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry, i) => {
-      if (entry.isIntersecting) {
-        setTimeout(() => {
-          entry.target.classList.add('visible');
-        }, 80 * (entry.target.dataset.delay || 0));
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.1 });
-
-  document.querySelectorAll('.fade-in').forEach((el, i) => {
-    el.dataset.delay = i % 4;
-    observer.observe(el);
-  });
-</script>
-</body>
-</html>
+      <div class="training-item fade-in
